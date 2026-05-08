@@ -1,0 +1,12 @@
+from selenium.webdriver.common.by import By
+
+class Registration_Locators:
+    PERSONAL_ACCOUNT_BUTTON = (By.XPATH, "//p[text() = 'Личный Кабинет']")  # Кнопка «Личный кабинет»
+    LOGIN_MAIN_BUTTON = (By.XPATH, "//button[text() = 'Войти в аккаунт']") # Кнопка «Войти в аккаунт»
+    REGISTER_LINK = (By.XPATH, "//a[text() = 'Зарегистрироваться']") # Ссылка «Зарегистрироваться»
+
+    NAME_FIELD = (By.XPATH, "//label[text()='Имя']/following-sibling::input") # Поле «Имя» на странице регистрации
+    EMAIL_FIELD = (By.XPATH, "//label[text()='Email']/following-sibling::input") # Поле «Email» на странице регистрации
+    PASSWORD_FIELD = (By.XPATH, "//label[text()='Пароль']/following-sibling::input") # Поле «Пароль» на странице регистрации
+    REGISTER_BUTTON = (By.XPATH, "//button[text() = 'Зарегистрироваться']") # Ссылка «Зарегистрироваться»
+    
