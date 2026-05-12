@@ -26,4 +26,10 @@ class Registration_Locators:
     CONSTRUCTOR_BUTTON = (By.XPATH, "//p[text() = 'Конструктор']") # Кнопка «Конструктор» в шапке сайта
     LOGO_BUTTON = (By.XPATH, "//div[@class='AppHeader_header__logo__2D0X2']") # Лого в шапке сайта
 
-    LOGOUT_BUTTON = (By.XPATH, "//button[text() = 'Выход']")
+    LOGOUT_BUTTON = (By.XPATH, "//button[text() = 'Выход']") # Кнопка «Выход»
+
+    SAUCES_SECTION = (By.XPATH, "//span[text() = 'Соусы']") # Раздел «Соусы»
+    BUNS_SECTION = (By.XPATH, "//span[text() = 'Булки']") # Раздел «Булки»
+    FILLING_SECTION = (By.XPATH, "//span[text() = 'Начинки']") # Раздел «Начинки»
+
+    SELECTED_SECTION = (By.XPATH, "//div[contains(@class, 'tab_tab_type_current')]") # Активный раздел конструктора
