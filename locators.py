@@ -25,3 +25,5 @@ class Registration_Locators:
 
     CONSTRUCTOR_BUTTON = (By.XPATH, "//p[text() = 'Конструктор']") # Кнопка «Конструктор» в шапке сайта
     LOGO_BUTTON = (By.XPATH, "//div[@class='AppHeader_header__logo__2D0X2']") # Лого в шапке сайта
+
+    LOGOUT_BUTTON = (By.XPATH, "//button[text() = 'Выход']")
