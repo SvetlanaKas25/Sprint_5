@@ -33,3 +33,4 @@ class Registration_Locators:
     FILLING_SECTION = (By.XPATH, "//span[text() = 'Начинки']") # Раздел «Начинки»
 
     SELECTED_SECTION = (By.XPATH, "//div[contains(@class, 'tab_tab_type_current')]") # Активный раздел конструктора
+    
