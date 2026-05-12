@@ -14,3 +14,5 @@ class Registration_Locators:
     FORGOT_PASSWORD_LINK = (By.XPATH, "//a[text() = 'Восстановить пароль']") # Ссылка «Восстановить пароль»
 
     INCORRECT_PASSWORD_MESSAGE = (By.XPATH, "//p[text() = 'Некорректный пароль']") # Сообщение «Некорректный пароль»
+
+    ORDER_BUTTON = (By.XPATH, "//button[text() = 'Оформить заказ']") # Кнопка «Оформить заказ»
