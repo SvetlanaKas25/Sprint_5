@@ -21,3 +21,19 @@ class TestLogin:
         WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.ORDER_BUTTON))
 
         assert driver.find_element(*Registration_Locators.ORDER_BUTTON).is_displayed()
+
+    
+    # Вход через кнопку «Личный кабинет»
+    def test_login_personal_account_button(self, driver):    
+
+        driver.get("https://stellarburgers.education-services.ru/")
+
+        driver.find_element(*Registration_Locators.PERSONAL_ACCOUNT_BUTTON).click()
+        WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.REGISTER_LINK))
+
+        driver.find_element(*Registration_Locators.EMAIL_FIELD).send_keys(Credentials.email)
+        driver.find_element(*Registration_Locators.PASSWORD_FIELD).send_keys(Credentials.password)
+        driver.find_element(*Registration_Locators.LOGIN_BUTTON).click()
+        WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.ORDER_BUTTON))
+
+        assert driver.find_element(*Registration_Locators.ORDER_BUTTON).is_displayed()
