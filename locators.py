@@ -10,3 +10,5 @@ class Registration_Locators:
     PASSWORD_FIELD = (By.XPATH, "//label[text()='Пароль']/following-sibling::input") # Поле «Пароль» на странице регистрации
     REGISTER_BUTTON = (By.XPATH, "//button[text() = 'Зарегистрироваться']") # Ссылка «Зарегистрироваться»
     
+    LOGIN_BUTTON = (By.XPATH, "//button[text() = 'Войти']") # Кнопка «Войти»
+    FORGOT_PASSWORD_LINK = (By.XPATH, "//a[text() = 'Восстановить пароль']") # Ссылка «Восстановить пароль»
