@@ -1,0 +1,29 @@
+from helpers import generate_random_credentials
+from selenium.webdriver.support.wait import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
+from locators import Registration_Locators
+
+class TestRegister:
+
+    def test_successful_registration(self, driver):
+        
+        name, email, password = generate_random_credentials()
+
+        driver.get("https://stellarburgers.education-services.ru/")
+        
+        driver.find_element(*Registration_Locators.PERSONAL_ACCOUNT_BUTTON).click()
+        WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.REGISTER_LINK))
+        
+        driver.find_element(*Registration_Locators.REGISTER_LINK).click()
+
+        driver.find_element(*Registration_Locators.NAME_FIELD).send_keys(name)
+        driver.find_element(*Registration_Locators.EMAIL_FIELD).send_keys(email)
+        driver.find_element(*Registration_Locators.PASSWORD_FIELD).send_keys(password)
+        driver.find_element(*Registration_Locators.REGISTER_BUTTON).click()
+
+        WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.LOGIN_BUTTON))
+        
+        assert driver.find_element(*Registration_Locators.FORGOT_PASSWORD_LINK).is_displayed()
+
+        
