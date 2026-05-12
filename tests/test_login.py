@@ -40,7 +40,7 @@ class TestLogin:
     
 
     # Вход через кнопку в форме регистрации
-    def test_login_main_button(self, driver):    
+    def test_login_link_registration(self, driver):    
 
         driver.get("https://stellarburgers.education-services.ru/")
 
@@ -56,3 +56,4 @@ class TestLogin:
         WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.ORDER_BUTTON))
 
         assert driver.find_element(*Registration_Locators.ORDER_BUTTON).is_displayed()
+
