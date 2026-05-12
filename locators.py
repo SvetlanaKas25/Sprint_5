@@ -22,3 +22,6 @@ class Registration_Locators:
     RECOVERY_PASSWORD_LINK = (By.XPATH, "//a[text() = 'Восстановить пароль']") # Ссылка «Восстановить пароль»
 
     PROFILE = (By.XPATH, "//a[text() = 'Профиль']") # Раздел Профиль
+
+    CONSTRUCTOR_BUTTON = (By.XPATH, "//p[text() = 'Конструктор']") # Кнопка «Конструктор» в шапке сайта
+    LOGO_BUTTON = (By.XPATH, "//div[@class='AppHeader_header__logo__2D0X2']") # Лого в шапке сайта
