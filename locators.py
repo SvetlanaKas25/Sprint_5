@@ -18,3 +18,6 @@ class Registration_Locators:
     ORDER_BUTTON = (By.XPATH, "//button[text() = 'Оформить заказ']") # Кнопка «Оформить заказ»
 
     LOGIN_LINK_REGISTRATION = (By.XPATH, "//a[text() = 'Войти']") # Ссылка «Войти» в форме регистрации
+
+    RECOVERY_PASSWORD_LINK = (By.XPATH, "//a[text() = 'Восстановить пароль']") # Ссылка «Восстановить пароль»
+    
