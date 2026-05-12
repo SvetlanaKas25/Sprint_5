@@ -8,7 +8,7 @@ class Registration_Locators:
     NAME_FIELD = (By.XPATH, "//label[text()='Имя']/following-sibling::input") # Поле «Имя» на странице регистрации
     EMAIL_FIELD = (By.XPATH, "//label[text()='Email']/following-sibling::input") # Поле «Email» на странице регистрации
     PASSWORD_FIELD = (By.XPATH, "//label[text()='Пароль']/following-sibling::input") # Поле «Пароль» на странице регистрации
-    REGISTER_BUTTON = (By.XPATH, "//button[text() = 'Зарегистрироваться']") # Ссылка «Зарегистрироваться»
+    REGISTER_BUTTON = (By.XPATH, "//button[text() = 'Зарегистрироваться']") # Кнопка «Зарегистрироваться»
     
     LOGIN_BUTTON = (By.XPATH, "//button[text() = 'Войти']") # Кнопка «Войти»
     FORGOT_PASSWORD_LINK = (By.XPATH, "//a[text() = 'Восстановить пароль']") # Ссылка «Восстановить пароль»
@@ -16,3 +16,5 @@ class Registration_Locators:
     INCORRECT_PASSWORD_MESSAGE = (By.XPATH, "//p[text() = 'Некорректный пароль']") # Сообщение «Некорректный пароль»
 
     ORDER_BUTTON = (By.XPATH, "//button[text() = 'Оформить заказ']") # Кнопка «Оформить заказ»
+
+    LOGIN_LINK_REGISTRATION = (By.XPATH, "//a[text() = 'Войти']") # Ссылка «Войти» в форме регистрации
