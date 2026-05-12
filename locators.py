@@ -20,4 +20,5 @@ class Registration_Locators:
     LOGIN_LINK_REGISTRATION = (By.XPATH, "//a[text() = 'Войти']") # Ссылка «Войти» в форме регистрации
 
     RECOVERY_PASSWORD_LINK = (By.XPATH, "//a[text() = 'Восстановить пароль']") # Ссылка «Восстановить пароль»
-    
+
+    PROFILE = (By.XPATH, "//a[text() = 'Профиль']") # Раздел Профиль
