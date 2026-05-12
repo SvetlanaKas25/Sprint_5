@@ -17,7 +17,7 @@ class TestLogin:
 
         driver.find_element(*Registration_Locators.EMAIL_FIELD).send_keys(Credentials.email)
         driver.find_element(*Registration_Locators.PASSWORD_FIELD).send_keys(Credentials.password)
-        driver.find_element(*Registration_Locators.REGISTER_BUTTON).click()
+        driver.find_element(*Registration_Locators.LOGIN_BUTTON).click()
         WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.ORDER_BUTTON))
 
-        assert driver.find_element(Registration_Locators.ORDER_BUTTON).is_displayed()
+        assert driver.find_element(*Registration_Locators.ORDER_BUTTON).is_displayed()
