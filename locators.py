@@ -12,3 +12,5 @@ class Registration_Locators:
     
     LOGIN_BUTTON = (By.XPATH, "//button[text() = 'Войти']") # Кнопка «Войти»
     FORGOT_PASSWORD_LINK = (By.XPATH, "//a[text() = 'Восстановить пароль']") # Ссылка «Восстановить пароль»
+
+    INCORRECT_PASSWORD_MESSAGE = (By.XPATH, "//p[text() = 'Некорректный пароль']") # Сообщение «Некорректный пароль»
