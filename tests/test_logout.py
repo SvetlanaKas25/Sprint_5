@@ -2,6 +2,7 @@ from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 from data import Credentials
+from url import MAIN_URL
 from locators import Registration_Locators
 
 
@@ -10,7 +11,7 @@ class TestLogout:
     # Выход из аккаунта
     def test_logout(self, driver):    
 
-        driver.get("https://stellarburgers.education-services.ru/")
+        driver.get(MAIN_URL)
 
         driver.find_element(*Registration_Locators.LOGIN_MAIN_BUTTON).click()
         WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.REGISTER_LINK))
