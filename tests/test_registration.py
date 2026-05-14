@@ -43,4 +43,6 @@ class TestRegister:
         driver.find_element(*Registration_Locators.PASSWORD_FIELD).send_keys(invalid_password)
         driver.find_element(*Registration_Locators.REGISTER_BUTTON).click()
 
-        assert driver.find_element(*Registration_Locators.INCORRECT_PASSWORD_MESSAGE).is_displayed()
+        WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.INCORRECT_PASSWORD_MESSAGE))
+
+        assert "Некорректный пароль" in driver.find_element(*Registration_Locators.INCORRECT_PASSWORD_MESSAGE).text
