@@ -6,8 +6,8 @@ class Registration_Locators:
     LOGIN_MAIN_BUTTON = (By.XPATH, "//button[contains(text(), 'Войти в аккаунт')]") # Кнопка «Войти в аккаунт»
     REGISTER_LINK = (By.XPATH, "//a[contains(text(), 'Зарегистрироваться')]") # Ссылка «Зарегистрироваться»
 
-    NAME_FIELD = (By.XPATH, "(//input[@type='text'])[1]") # Поле «Имя» на странице регистрации
-    EMAIL_FIELD = (By.XPATH, "(//input[@type='text'])[2]") # Поле «Email» на странице регистрации
+    NAME_FIELD = (By.XPATH, "//label[text()='Имя']/following-sibling::input") # Поле «Имя» на странице регистрации
+    EMAIL_FIELD = (By.XPATH, "//label[text()='Email']/following-sibling::input") # Поле «Email» на странице регистрации
     PASSWORD_FIELD = (By.XPATH, "//input[@type='password']") # Поле «Пароль» на странице регистрации
     REGISTER_BUTTON = (By.XPATH, "//button[contains(text(), 'Зарегистрироваться')]") # Кнопка «Зарегистрироваться»
     
