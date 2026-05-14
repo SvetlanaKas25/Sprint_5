@@ -23,8 +23,13 @@ class TestRegister:
         driver.find_element(*Registration_Locators.REGISTER_BUTTON).click()
 
         WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.LOGIN_BUTTON))
+
+        driver.find_element(*Registration_Locators.EMAIL_FIELD).send_keys(email)
+        driver.find_element(*Registration_Locators.PASSWORD_FIELD).send_keys(password)
+        driver.find_element(*Registration_Locators.LOGIN_BUTTON).click()
+        WebDriverWait(driver, 8).until(EC.visibility_of_element_located(Registration_Locators.ORDER_BUTTON))
         
-        assert driver.find_element(*Registration_Locators.FORGOT_PASSWORD_LINK).is_displayed()
+        assert driver.current_url == "https://stellarburgers.education-services.ru/"
 
     
     def test_registration_invalid_password(self, driver):
